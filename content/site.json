@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Chubby Fish",
+    "description": "Chubby Fish, Lebanon's first design-led handroll bar. Pasteur Street, Gemmayzeh, Beirut. Handrolls by day, sound by night."
+  },
+  "links": {
+    "instagram": "https://www.instagram.com/chubbychubbyfish/",
+    "instagram_handle": "@chubbychubbyfish",
+    "maps": "https://share.google/m7Ng0LMx3rlQn4Ew5"
+  },
+  "hero": {
+    "label": "Handroll bar · Gemmayzeh, Beirut",
+    "headline": "Rolls that awaken.",
+    "headline_accent": "Drinks that linger.",
+    "intro": "Fresh temaki hand-rolled at the counter from 1 PM. From 11 PM, a DJ takes over and the counter becomes a bar.",
+    "image": "img/terrace.jpg",
+    "image_alt": "The Chubby Fish terrace on Pasteur Street, with yellow umbrellas and plants"
+  },
+  "about": {
+    "label": "About us",
+    "title": "Chubby is always hungry. Fish never stops moving.",
+    "lead": "Chubby Fish started as a story about an unlikely friendship.",
+    "paragraphs": [
+      "When Chubby catches Fish, he doesn’t eat him. He takes care of him instead. In return, Fish teaches Chubby how to dance. Together they share food, drinks, music and long nights, and they build a small world that others want to join.",
+      "That world is Lebanon’s first design-led handroll bar. Chefs roll each handroll to order at an intimate counter and hand it straight to you the moment it’s ready. Global handroll culture, with the warmth and spontaneous rhythm of a Beirut night."
+    ],
+    "illustration": "img/table.png",
+    "photo": "img/counter.jpg",
+    "photo_alt": "The red handroll counter with bar stools and chefs at work"
+  },
+  "gallery": [
+    { "image": "img/handrolls.jpg", "alt": "Handrolls lined up on a plate" },
+    { "image": "img/nigiri.jpg", "alt": "Salmon nigiri" },
+    { "image": "img/burger.jpg", "alt": "Wagyu burger" },
+    { "image": "img/cocktail.jpg", "alt": "House cocktail in the sun" },
+    { "image": "img/records.jpg", "alt": "Wall of vinyl records behind the bar" }
+  ],
+  "hours": {
+    "title": "Two moods, one counter",
+    "day_time": "1 PM — 11 PM",
+    "day_text": "Handrolls made in front of you at the counter, at the tables or out on the terrace.",
+    "night_time": "From 11 PM",
+    "night_text": "The lights soften, the music comes forward and the DJ takes over. Cocktails, sake and records into the night."
+  },
+  "visit": {
+    "title": "Pass by for a bite",
+    "flagship_label": "Flagship · Open year-round",
+    "flagship_name": "Gemmayzeh",
+    "flagship_address": "Pasteur Street, Gemmayzeh, Beirut, Lebanon",
+    "flagship_image": "img/storefront.jpg",
+    "show_summer": true,
+    "summer_label": "Summer season",
+    "summer_name": "Faqra Club",
+    "summer_text": "Every summer our counter moves up the mountain to Faqra Club, Mount Lebanon."
+  },
+  "reviews": {
+    "show": true,
+    "score": "4.9",
+    "count_text": "1,437 Google reviews",
+    "quotes": [
+      { "quote": "This one deserves the hype.", "author": "@JOYTASSIDIS" },
+      { "quote": "Hand rolls, burgers and beats in the heart of Beirut.", "author": "@TASTEANDFLAVORS" },
+      { "quote": "Gemmayze’s handroll spot.", "author": "@VIBE.BEIRUT" },
+      { "quote": "Chubby Fish is definitely a must for your Beirut list.", "author": "@FOOD_GURU1" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 Chubby Fish · Pasteur Street, Gemmayzeh, Beirut"
+  }
+}

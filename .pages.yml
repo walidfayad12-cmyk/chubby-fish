@@ -1,0 +1,201 @@
+# Admin panel (Pages CMS) — open app.pagescms.org, sign in with GitHub, pick this repository.
+# Every change you save here is published to the live site within about a minute.
+
+media:
+  input: img
+  output: img
+  categories: [image]
+
+content:
+  # ───────────────────────── MENU ─────────────────────────
+  - name: menu
+    label: Menu & prices
+    type: file
+    path: content/menu.json
+    format: json
+    fields:
+      - name: title
+        label: Menu heading
+        type: string
+      - name: intro
+        label: Intro line under the heading
+        type: text
+      - name: currency
+        label: Currency symbol shown after prices
+        type: string
+      - name: categories
+        label: Menu sections
+        type: object
+        description: Drag sections to reorder. Tick "Hide" to take a whole section off the site without deleting it.
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Section name
+            type: string
+            required: true
+          - name: subtitle
+            label: Small text next to the name (e.g. 3 pcs)
+            type: string
+          - name: compact
+            label: Single-column list (for short items without descriptions)
+            type: boolean
+          - name: hidden
+            label: Hide this section
+            type: boolean
+          - name: items
+            label: Dishes
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name} — {price}"
+            fields:
+              - name: name
+                label: Dish name
+                type: string
+                required: true
+              - name: note
+                label: Portion note (e.g. 3 pcs) — optional
+                type: string
+              - name: description
+                label: Description / ingredients (separate with | )
+                type: string
+              - name: price
+                label: Price
+                type: number
+              - name: hidden
+                label: Sold out / hide
+                type: boolean
+          - name: extras
+            label: Extras line under the section — optional
+            type: text
+      - name: lunch
+        label: Chubby Lunch offer
+        type: object
+        fields:
+          - name: show
+            label: Show the lunch offer
+            type: boolean
+          - name: title
+            label: Title
+            type: string
+          - name: when
+            label: Days & times
+            type: string
+          - name: price
+            label: Price
+            type: number
+          - name: sides
+            label: Sides
+            type: string
+            list: true
+          - name: handrolls
+            label: Handrolls
+            type: string
+            list: true
+          - name: dessert
+            label: Dessert
+            type: string
+            list: true
+          - name: note
+            label: Note under the offer
+            type: text
+      - name: footnote
+        label: Small print at the bottom of the menu
+        type: string
+
+  # ───────────────────────── WEBSITE ─────────────────────────
+  - name: site
+    label: Website text & photos
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: label, label: Small label above the headline, type: string }
+          - { name: headline, label: Headline (black), type: string }
+          - { name: headline_accent, label: Headline second line (red), type: string }
+          - { name: intro, label: Intro text, type: text }
+          - { name: image, label: Main photo, type: image }
+          - { name: image_alt, label: Photo description (for accessibility & Google), type: string }
+      - name: about
+        label: About us
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: lead, label: First line (bold), type: text }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - { name: illustration, label: Illustration, type: image }
+          - { name: photo, label: Photo, type: image }
+          - { name: photo_alt, label: Photo description, type: string }
+      - name: gallery
+        label: Photo strip (up to 5 shown side by side)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{alt}"
+        fields:
+          - { name: image, label: Photo, type: image, required: true }
+          - { name: alt, label: Photo description, type: string }
+      - name: hours
+        label: Opening hours
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: day_time, label: Day hours (e.g. 1 PM — 11 PM), type: string }
+          - { name: day_text, label: Day description, type: text }
+          - { name: night_time, label: Night hours (e.g. From 11 PM), type: string }
+          - { name: night_text, label: Night description, type: text }
+      - name: visit
+        label: Locations
+        type: object
+        fields:
+          - { name: title, label: Section title, type: string }
+          - { name: flagship_label, label: Gemmayzeh — small label, type: string }
+          - { name: flagship_name, label: Gemmayzeh — name, type: string }
+          - { name: flagship_address, label: Gemmayzeh — address, type: string }
+          - { name: flagship_image, label: Gemmayzeh — photo, type: image }
+          - { name: show_summer, label: Show the summer location, type: boolean }
+          - { name: summer_label, label: Summer — small label, type: string }
+          - { name: summer_name, label: Summer — name, type: string }
+          - { name: summer_text, label: Summer — text, type: text }
+      - name: reviews
+        label: Reviews
+        type: object
+        fields:
+          - { name: show, label: Show reviews section, type: boolean }
+          - { name: score, label: Google rating (e.g. 4.9), type: string }
+          - { name: count_text, label: Review count text, type: string }
+          - name: quotes
+            label: Quotes
+            type: object
+            list: true
+            fields:
+              - { name: quote, label: Quote, type: string }
+              - { name: author, label: Author / handle, type: string }
+      - name: links
+        label: Links
+        type: object
+        fields:
+          - { name: instagram, label: Instagram URL, type: string }
+          - { name: instagram_handle, label: Instagram handle, type: string }
+          - { name: maps, label: Google Maps URL, type: string }
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: copyright, label: Copyright line, type: string }
+      - name: seo
+        label: Google search listing
+        type: object
+        fields:
+          - { name: title, label: Browser tab title, type: string }
+          - { name: description, label: Google description (1–2 sentences), type: text }

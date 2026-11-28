@@ -1,0 +1,107 @@
+{
+  "title": "Food menu",
+  "intro": "Order a few at a time, in rounds. Handrolls start from 8$. All prices in USD, taxes inclusive.",
+  "currency": "$",
+  "categories": [
+    {
+      "title": "Chubby Sets", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "3x Handrolls", "note": "", "description": "Spicy salmon | tempura ebi | spicy crab", "price": 25, "hidden": false },
+        { "name": "4x Handrolls", "note": "", "description": "Spicy salmon | tempura ebi | spicy crab | negitoro", "price": 32, "hidden": false },
+        { "name": "5x Handrolls", "note": "", "description": "Spicy salmon | tempura ebi | spicy crab | negitoro | hamachi", "price": 40, "hidden": false },
+        { "name": "6x Handrolls", "note": "", "description": "Spicy salmon | tempura ebi | spicy crab | negitoro | hamachi | wagyu", "price": 48, "hidden": false }
+      ]
+    },
+    {
+      "title": "Chubby Rolls", "subtitle": "", "compact": false, "hidden": false,
+      "extras": "Extras: salmon or hamachi 3$ · ikura or tobiko 2$ · tuna 3.5$ · spicy crab or scallops 4$ · wagyu or lobster 5$",
+      "items": [
+        { "name": "Spicy Salmon", "note": "", "description": "Cucumber | spicy mayo | sesame seed", "price": 10, "hidden": false },
+        { "name": "Spicy Tuna", "note": "", "description": "Cucumber | spicy mayo | sesame seed", "price": 11, "hidden": false },
+        { "name": "Spicy Crab", "note": "", "description": "Cucumber | yuzukosho | orange tobiko", "price": 11, "hidden": false },
+        { "name": "Tempura Ebi", "note": "", "description": "Cucumber | negi | teriyaki mayo", "price": 9, "hidden": false },
+        { "name": "Salmon & Ikura", "note": "", "description": "Cucumber | togarashi | Japanese mayo", "price": 13, "hidden": false },
+        { "name": "Negitoro", "note": "", "description": "Bluefin tuna | negi | crispy onion", "price": 11, "hidden": false },
+        { "name": "Hamachi", "note": "", "description": "Wasabi mayo | negi | quinoa furikake", "price": 11, "hidden": false },
+        { "name": "Surf", "note": "", "description": "Lobster meat | cucumber | yuzukosho", "price": 12, "hidden": false },
+        { "name": "Scallop", "note": "", "description": "Lemon salt | tempura crumbs | chives", "price": 12, "hidden": false },
+        { "name": "Wagyu", "note": "", "description": "Wagyu striploin MB9+ | kizami wasabi | crispy onion", "price": 13, "hidden": false },
+        { "name": "Surf & Turf", "note": "", "description": "Lobster and wagyu striploin MB9+ | truffle mayo | chives", "price": 15, "hidden": false },
+        { "name": "Cucumber & Avocado", "note": "", "description": "Avocado | cucumber", "price": 8, "hidden": false }
+      ]
+    },
+    {
+      "title": "Side Catch", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Edamame", "note": "", "description": "Sea salt or spicy salt", "price": 8, "hidden": false },
+        { "name": "Truffle Miso Soup", "note": "", "description": "Shitake | wakame | truffle oil | tofu", "price": 7, "hidden": false },
+        { "name": "Prawn Gyoza", "note": "3 pcs", "description": "Negi | ponzu | wakame oil", "price": 13, "hidden": false },
+        { "name": "Chicken Karaage", "note": "", "description": "Japanese fried chicken thigh | garlic aioli | teriyaki", "price": 14, "hidden": false },
+        { "name": "Spicy Salmon Biscuit", "note": "3 pcs", "description": "Avocado | spicy mayo | coriander", "price": 12, "hidden": false },
+        { "name": "Tuna Biscuit", "note": "3 pcs", "description": "Avocado | spicy mayo | coriander", "price": 14, "hidden": false }
+      ]
+    },
+    {
+      "title": "Off the Hook", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Chicken Katsu Sando", "note": "", "description": "Curry mayo | tonkatsu sauce | purple cabbage", "price": 17, "hidden": false },
+        { "name": "Fish Burger", "note": "", "description": "Tempura black cod | egg tartare sauce | aji amarillo", "price": 21, "hidden": false },
+        { "name": "Wagyu Burger", "note": "", "description": "Truffle mayo | smoked white cheddar cheese", "price": 22, "hidden": false }
+      ]
+    },
+    {
+      "title": "Fresh Greens", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Pickled Cucumber", "note": "", "description": "Sesame seed | togarashi ponzu", "price": 7, "hidden": false },
+        { "name": "Seaweed Salad", "note": "", "description": "Mix seaweed | walnut | sesame dressing", "price": 16, "hidden": false },
+        { "name": "Fresh Crab Salad", "note": "", "description": "Mizuna | kale | goma dressing", "price": 20, "hidden": false }
+      ]
+    },
+    {
+      "title": "Thin Cuts", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Salmon | Sake", "note": "", "description": "Aburi salmon | ponzu sesame | crispy quinoa", "price": 18, "hidden": false },
+        { "name": "Tuna | Maguro", "note": "", "description": "Akami | truffle ponzu | tartufata mayo", "price": 25, "hidden": false },
+        { "name": "Scallop | Hotate", "note": "", "description": "Mandarin orange | ponzu | wakame oil", "price": 22, "hidden": false }
+      ]
+    },
+    {
+      "title": "Sashimi", "subtitle": "3 pcs", "compact": true, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Salmon", "note": "", "description": "", "price": 8, "hidden": false },
+        { "name": "Chutoro", "note": "", "description": "", "price": 15, "hidden": false },
+        { "name": "Scallop", "note": "", "description": "", "price": 12, "hidden": false }
+      ]
+    },
+    {
+      "title": "Nigiris", "subtitle": "2 pcs", "compact": true, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Salmon", "note": "", "description": "", "price": 7, "hidden": false },
+        { "name": "Chutoro", "note": "", "description": "", "price": 14, "hidden": false },
+        { "name": "Otoro", "note": "", "description": "", "price": 15, "hidden": false },
+        { "name": "Scallop", "note": "", "description": "", "price": 9, "hidden": false },
+        { "name": "Wagyu", "note": "", "description": "", "price": 11, "hidden": false }
+      ]
+    },
+    {
+      "title": "Desserts", "subtitle": "", "compact": false, "hidden": false, "extras": "",
+      "items": [
+        { "name": "Black", "note": "", "description": "Bittersweet Valrhona chocolate | candied citrus skin | vanilla ice cream", "price": 12, "hidden": false },
+        { "name": "Yuzu Soft Serve", "note": "", "description": "Candied orange skin | speculoos crumble", "price": 11, "hidden": false },
+        { "name": "Yuzu Burnt Cheesecake", "note": "", "description": "Mix berries compote | butter crumble | coriander", "price": 14, "hidden": false },
+        { "name": "Mochis", "note": "2 pcs", "description": "Ask about our flavors", "price": 12, "hidden": false }
+      ]
+    }
+  ],
+  "lunch": {
+    "show": true,
+    "title": "Chubby Lunch",
+    "when": "Monday to Friday, 13:00 to 16:00",
+    "price": 25,
+    "sides": ["Truffle Miso Soup", "Pickled Cucumber"],
+    "handrolls": ["Spicy Salmon", "Tempura Ebi", "Spicy Crab"],
+    "dessert": ["Yuzu Soft Serve"],
+    "note": "Add a 250ml cocktail from our selection to the Chubby Lunch for 8$."
+  },
+  "footnote": "All prices are in USD and taxes inclusive"
+}
