@@ -25,15 +25,30 @@
       "That world is Lebanon’s first design-led handroll bar. Chefs roll each handroll to order at an intimate counter and hand it straight to you the moment it’s ready. Global handroll culture, with the warmth and spontaneous rhythm of a Beirut night."
     ],
     "illustration": "img/table.png",
-    "photo": "img/counter.jpg",
-    "photo_alt": "The red handroll counter with bar stools and chefs at work"
+    "photo": "img/records.jpg",
+    "photo_alt": "Wall of vinyl records behind the bar"
   },
   "gallery": [
-    { "image": "img/handrolls.jpg", "alt": "Handrolls lined up on a plate" },
-    { "image": "img/nigiri.jpg", "alt": "Salmon nigiri" },
-    { "image": "img/burger.jpg", "alt": "Wagyu burger" },
-    { "image": "img/cocktail.jpg", "alt": "House cocktail in the sun" },
-    { "image": "img/records.jpg", "alt": "Wall of vinyl records behind the bar" }
+    {
+      "image": "img/handrolls.jpg",
+      "alt": "Handrolls lined up on a plate"
+    },
+    {
+      "image": "img/nigiri.jpg",
+      "alt": "Salmon nigiri"
+    },
+    {
+      "image": "img/burger.jpg",
+      "alt": "Wagyu burger"
+    },
+    {
+      "image": "img/cocktail.jpg",
+      "alt": "House cocktail in the sun"
+    },
+    {
+      "image": "img/counter.jpg",
+      "alt": "The red handroll counter with bar stools and chefs at work"
+    }
   ],
   "hours": {
     "title": "Two moods, one counter",
@@ -58,10 +73,22 @@
     "score": "4.9",
     "count_text": "1,437 Google reviews",
     "quotes": [
-      { "quote": "This one deserves the hype.", "author": "@JOYTASSIDIS" },
-      { "quote": "Hand rolls, burgers and beats in the heart of Beirut.", "author": "@TASTEANDFLAVORS" },
-      { "quote": "Gemmayze’s handroll spot.", "author": "@VIBE.BEIRUT" },
-      { "quote": "Chubby Fish is definitely a must for your Beirut list.", "author": "@FOOD_GURU1" }
+      {
+        "quote": "This one deserves the hype.",
+        "author": "@JOYTASSIDIS"
+      },
+      {
+        "quote": "Hand rolls, burgers and beats in the heart of Beirut.",
+        "author": "@TASTEANDFLAVORS"
+      },
+      {
+        "quote": "Gemmayze’s handroll spot.",
+        "author": "@VIBE.BEIRUT"
+      },
+      {
+        "quote": "Chubby Fish is definitely a must for your Beirut list.",
+        "author": "@FOOD_GURU1"
+      }
     ]
   },
   "footer": {
