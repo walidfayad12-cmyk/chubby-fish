@@ -444,7 +444,8 @@ function renderSite(s) {
 
 function renderMenu(m) {
   const cur = esc(m.currency || '$');
-  const price = p => (p === '' || p == null) ? '' : `${esc(p)}${cur}`;
+  const showP = m.show_prices !== false;
+  const price = p => (!showP || p === '' || p == null) ? '' : `${esc(p)}${cur}`;
   text('menu-title', m.title); text('menu-intro', m.intro);
   const tabs = [];
   const cats = list(m.categories).filter(c => c && !c.hidden).map(c => {
@@ -453,17 +454,17 @@ function renderMenu(m) {
     tabs.push(c.title || 'Menu');
     return `<div class="cat" data-i="${tabs.length - 1}"><h3>${esc(c.title)}${c.subtitle ? `<small>${esc(c.subtitle)}</small>` : ''}</h3>
       <div class="items${c.compact ? ' one' : ''}">${items.map(i => `<div class="item"><b>${esc(i.name)}${i.note ? ` <i>(${esc(i.note)})</i>` : ''}</b><span class="p">${price(i.price)}</span>${i.description ? `<span class="d">${esc(i.description)}</span>` : ''}</div>`).join('')}</div>
-      ${c.extras ? `<p class="extras">${esc(c.extras)}</p>` : ''}</div>`;
+      ${c.extras && showP ? `<p class="extras">${esc(c.extras)}</p>` : ''}</div>`;
   }).join('');
   const l = m.lunch || {};
   const col = (label, xs) => list(xs).filter(Boolean).length ? `<div><p class="label">${esc(label)}</p>${list(xs).filter(Boolean).map(esc).join('<br>')}</div>` : '';
   if (l.show !== false) tabs.push(l.title || 'Lunch');
-  const lunch = l.show === false ? '' : `<div class="lunch" data-i="${tabs.length - 1}"><div><h3>${esc(l.title)}</h3><p class="when">${esc(l.when)}</p><p class="price">${price(l.price)}</p></div>
+  const lunch = l.show === false ? '' : `<div class="lunch" data-i="${tabs.length - 1}"><div><h3>${esc(l.title)}</h3><p class="when">${esc(l.when)}</p>${price(l.price) ? `<p class="price">${price(l.price)}</p>` : ''}</div>
     <div class="cols">${col('Sides', l.sides)}${col('Handrolls', l.handrolls)}${col('Dessert', l.dessert)}</div>
     ${l.note ? `<p class="note">${esc(l.note)}</p>` : ''}</div>`;
   const el = $('cats');
   el.classList.remove('loading');
-  el.innerHTML = cats + lunch + (m.footnote ? `<p class="fine">${esc(m.footnote)}</p>` : '');
+  el.innerHTML = cats + lunch + (m.footnote && showP ? `<p class="fine">${esc(m.footnote)}</p>` : '');
   $('chips').innerHTML = tabs.map((t, i) => `<button type="button" role="tab" data-i="${i}" aria-selected="false">${esc(t)}</button>`).join('');
   menuTabs = tabs;
   setCat(pendingCat ?? 0, false);
@@ -514,8 +515,8 @@ function renderTiles(s, m) {
   const cur = esc(m.currency || '$');
   const t = [];
   t.push(`<a class="tile xl photo" href="#menu">${g[0] ? `<img src="${src(g[0].image)}" alt="">` : ''}<span class="go" aria-hidden="true">↗</span>
-    <span class="k">Food menu</span><span class="t">See the menu</span><span class="s">${items.length} dishes${prices.length ? ` · from ${Math.min(...prices)}${cur}` : ''}</span></a>`);
-  if (l.show !== false) t.push(`<a class="tile orange" href="#menu" data-cat="lunch"><span class="k">${esc(l.when)}</span><span class="t">${esc(l.title)}</span><span class="s">${esc(l.price)}${cur} set</span></a>`);
+    <span class="k">Food menu</span><span class="t">See the menu</span><span class="s">${items.length} dishes${prices.length && m.show_prices !== false ? ` · from ${Math.min(...prices)}${cur}` : ''}</span></a>`);
+  if (l.show !== false) t.push(`<a class="tile orange" href="#menu" data-cat="lunch"><span class="k">${esc(l.when)}</span><span class="t">${esc(l.title)}</span><span class="s">${m.show_prices !== false && l.price ? `${esc(l.price)}${cur} set` : 'Set lunch menu'}</span></a>`);
   t.push(`<a class="tile kaki" href="#visit"><span class="k">Open daily</span><span class="hrs"><span><b>${esc(h.day_time)}</b><br>Handrolls</span><span><b>${esc(h.night_time)}</b><br>DJ &amp; bar</span></span></a>`);
   t.push(`<a class="tile w photo" href="#visit">${v.flagship_image ? `<img src="${src(v.flagship_image)}" alt="">` : ''}<span class="go" aria-hidden="true">↗</span>
     <span class="k">${esc(v.flagship_name)}</span><span class="t">Find us</span><span class="s">${esc(v.flagship_address)}</span></a>`);

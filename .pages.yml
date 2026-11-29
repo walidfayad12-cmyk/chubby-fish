@@ -14,6 +14,10 @@ content:
     path: content/menu.json
     format: json
     fields:
+      - name: show_prices
+        label: Show prices on the website
+        type: boolean
+        description: Off hides every price, the extras line and the small print. Prices you enter are kept.
       - name: title
         label: Menu heading
         type: string
