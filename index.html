@@ -92,11 +92,12 @@ header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1p
 
 /* Photo band */
 .band{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:6px;padding-inline:6px}
+#band2{padding-bottom:6px}
 .band img{width:100%;aspect-ratio:4/5;object-fit:cover}
 
 /* Hours */
 .hours .head{margin-bottom:clamp(40px,6vw,72px)}
-.hours .head .label{color:var(--kaki);margin-bottom:16px}
+.hours .head .label{color:var(--black);margin-bottom:16px}
 .moods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,7vw,104px)}
 .mood{border-top:1px solid var(--line);padding-top:28px}
 .mood .ch{width:clamp(80px,9vw,120px);margin-top:28px}
@@ -108,7 +109,7 @@ header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1p
 
 /* Story */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:start}
-.story .label{color:var(--red);margin-bottom:16px}
+.story .label{color:var(--black);margin-bottom:16px}
 .story .lead{margin:24px 0 16px;font-weight:700}
 .story .txt p + p{margin-top:14px}
 .story .txt p{max-width:52ch}
@@ -134,7 +135,7 @@ header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1p
 .visit .sub{color:var(--ink2);margin-bottom:32px}
 .visit .btns .btn{min-height:64px;font-size:.88rem;flex:1 1 auto;white-space:nowrap}
 .visit .summer{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);max-width:52ch}
-.visit .summer b{display:block;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.7rem;line-height:1;color:var(--kaki);margin:8px 0}
+.visit .summer b{display:block;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.7rem;line-height:1;color:var(--black);margin:8px 0}
 .visit .ill{width:min(100%,440px);justify-self:center}
 
 /* Footer — beige */
@@ -209,7 +210,7 @@ footer nav a:hover{color:var(--red)}
   .chips::-webkit-scrollbar{display:none}
   .chips button{flex:none}
   .mood .ch{width:72px;margin-top:20px}
-  .hero img{object-position:62% 40%}
+  .hero img{object-position:50% 50%}
   .hero::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.25) 35%,rgba(0,0,0,.72) 100%)}
   footer{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
   .tabbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--cream);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
@@ -285,6 +286,8 @@ body :is(.h2,.hero h1,.mood .time,.cat h3,.lunch h3,.lunch .price,.quotes q,.rev
         <div><img class="ill" id="about-ill" alt="Illustration of Chubby and Fish sharing a drink at a small table" loading="lazy"><img class="photo" id="about-photo" alt="" loading="lazy"></div>
       </div>
     </section>
+
+    <div class="band" id="band2" aria-label="Photos of the space"></div>
 
     <section class="sect reviews" id="reviews">
       <div class="wrap grid">
@@ -382,11 +385,15 @@ function renderSite(s) {
   text('mf-label', f.label); text('mf-title', f.title); text('mf-text', f.text); text('mf-cta', f.cta || 'See the full menu');
   setImg('mf-img', f.image, f.image_alt || '');
 
-  const g = list(s.gallery).filter(x => x && x.image);
-  const band = $('band');
-  band.style.setProperty('--n', Math.min(Math.max(g.length, 1), 6));
-  band.innerHTML = g.map(x => `<img src="${src(x.image)}" alt="${esc(x.alt)}" loading="lazy">`).join('');
-  if (!g.length) band.remove();
+  const band = (id, xs) => {
+    const g = list(xs).filter(x => x && x.image), el = $(id);
+    if (!el) return;
+    if (!g.length) { el.remove(); return; }
+    el.style.setProperty('--n', Math.min(g.length, 4));
+    el.innerHTML = g.map(x => `<img src="${src(x.image)}" alt="${esc(x.alt)}" loading="lazy">`).join('');
+  };
+  band('band', s.gallery);
+  band('band2', s.space_gallery);
 
   const hr = s.hours || {};
   text('hours-title', hr.title); text('day-time', hr.day_time); text('day-text', hr.day_text);
@@ -410,7 +417,7 @@ function renderSite(s) {
   text('visit-addr', v.flagship_address);
   text('visit-sub', [v.flagship_label, L.whatsapp_display && `WhatsApp ${L.whatsapp_display}`].filter(Boolean).join(' · '));
   setImg('visit-ill', v.illustration);
-  $('summer').innerHTML = v.show_summer === false ? '' : `<p class="label" style="margin:0;color:var(--ink2)">${esc(v.summer_label)}</p><b>${esc(v.summer_name)}</b><p>${esc(v.summer_text)}</p>`;
+  $('summer').innerHTML = v.show_summer === false ? '' : `<p class="label" style="margin:0;color:var(--black)">${esc(v.summer_label)}</p><b>${esc(v.summer_name)}</b><p>${esc(v.summer_text)}</p>`;
 
   text('copyright', (s.footer || {}).copyright);
 }

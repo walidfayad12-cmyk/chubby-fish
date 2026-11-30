@@ -15,8 +15,8 @@
     "headline": "Rolls that awaken.",
     "headline_accent": "Drinks that linger.",
     "intro": "Fresh temaki hand-rolled at the counter from 1 PM. From 11 PM, a DJ takes over and the counter becomes a bar.",
-    "image": "img/terrace.jpg",
-    "image_alt": "The Chubby Fish terrace on Pasteur Street, with yellow umbrellas and plants",
+    "image": "img/photos/hero-cocktails-records.jpg",
+    "image_alt": "House cocktails on the bar in front of the Chubby Fish vinyl wall",
     "cta_book": "Book a table",
     "cta_menu": "See the menu"
   },
@@ -29,25 +29,41 @@
       "That world is Lebanon’s first design-led handroll bar. Chefs roll each handroll to order at an intimate counter and hand it straight to you the moment it’s ready. Global handroll culture, with the warmth and spontaneous rhythm of a Beirut night."
     ],
     "illustration": "img/characters/story-table-black.png",
-    "photo": "img/counter.jpg",
-    "photo_alt": "The red handroll counter with chefs at work"
+    "photo": "img/photos/chef-with-fish.jpg",
+    "photo_alt": "A Chubby Fish chef holding up a whole fish"
   },
   "gallery": [
     {
-      "image": "img/nigiri.jpg",
-      "alt": "Salmon nigiri"
+      "image": "img/photos/handroll-tuna.jpg",
+      "alt": "Spicy tuna handroll on nori"
     },
     {
-      "image": "img/burger.jpg",
-      "alt": "Wagyu burger"
+      "image": "img/photos/tuna-tataki.jpg",
+      "alt": "Tuna thin cuts with ponzu"
     },
     {
-      "image": "img/cheesecake.jpg",
-      "alt": "Yuzu burnt cheesecake"
+      "image": "img/photos/gyoza-table.jpg",
+      "alt": "Prawn gyoza and dishes on the table"
     },
     {
-      "image": "img/cocktail.jpg",
-      "alt": "House cocktail in the sun"
+      "image": "img/photos/cocktail-orange.jpg",
+      "alt": "House cocktail at the bar"
+    },
+    {
+      "image": "img/photos/wagyu-plate.jpg",
+      "alt": "Wagyu on a Chubby Fish plate"
+    },
+    {
+      "image": "img/photos/scallops.jpg",
+      "alt": "Scallops in sauce"
+    },
+    {
+      "image": "img/photos/tuna-loin.jpg",
+      "alt": "Fresh tuna loin"
+    },
+    {
+      "image": "img/photos/cocktail-red.jpg",
+      "alt": "Red cocktail in the sun"
     }
   ],
   "hours": {
@@ -103,9 +119,27 @@
     "label": "On the menu",
     "title": "Rolled to order, handed straight to you",
     "text": "Crisp nori, warm rice and the freshest fish, rolled at the counter the moment you order. Start with a set, then keep going in rounds.",
-    "image": "img/handrolls.jpg",
-    "image_alt": "Handrolls lined up on a plate",
+    "image": "img/photos/handroll-overhead.jpg",
+    "image_alt": "A handroll on nori, seen from above",
     "highlights": [],
     "cta": "See the full menu"
-  }
+  },
+  "space_gallery": [
+    {
+      "image": "img/photos/counter-stools.jpg",
+      "alt": "Orange stools at the handroll counter"
+    },
+    {
+      "image": "img/photos/records-table.jpg",
+      "alt": "Table in front of the vinyl wall"
+    },
+    {
+      "image": "img/photos/terrace-tables.jpg",
+      "alt": "Terrace tables among the plants"
+    },
+    {
+      "image": "img/photos/night-lightbox.jpg",
+      "alt": "The Chubby Fish lightbox at night"
+    }
+  ]
 }

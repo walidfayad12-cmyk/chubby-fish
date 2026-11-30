@@ -156,7 +156,17 @@ content:
           - { name: photo, label: Photo, type: image }
           - { name: photo_alt, label: Photo description, type: string }
       - name: gallery
-        label: Photo band (food & drinks, 4 work best)
+        label: Photo band (food & drinks, 4 or 8 work best)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{alt}"
+        fields:
+          - { name: image, label: Photo, type: image, required: true }
+          - { name: alt, label: Photo description, type: string }
+      - name: space_gallery
+        label: Photo band 2 (the space, 4 work best)
         type: object
         list:
           collapsible:
