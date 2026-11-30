@@ -105,12 +105,7 @@
     "text": "Crisp nori, warm rice and the freshest fish, rolled at the counter the moment you order. Start with a set, then keep going in rounds.",
     "image": "img/handrolls.jpg",
     "image_alt": "Handrolls lined up on a plate",
-    "highlights": [
-      "Spicy Salmon",
-      "Surf & Turf",
-      "Wagyu Burger",
-      "Yuzu Burnt Cheesecake"
-    ],
+    "highlights": [],
     "cta": "See the full menu"
   }
 }

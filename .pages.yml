@@ -174,10 +174,6 @@ content:
           - { name: day_text, label: Day description, type: text }
           - { name: night_time, label: Night hours (e.g. From 11 PM), type: string }
           - { name: night_text, label: Night description, type: text }
-          - { name: day_image, label: Day photo, type: image }
-          - { name: day_image_alt, label: Day photo description, type: string }
-          - { name: night_image, label: Night photo, type: image }
-          - { name: night_image_alt, label: Night photo description, type: string }
       - name: visit
         label: Locations
         type: object
