@@ -26,7 +26,7 @@
 :root{
   --cream:#F3EEDF; --black:#000000; --red:#A03A33; --kaki:#54663F; --orange:#E07239;
   --ink2:#3a352d; --line:rgba(0,0,0,.18);
-  --display:"kranto-cond","Kranto Cond","Kranto Cond Black Display","Anton","Impact","Arial Narrow",sans-serif;
+  --display:"kranto-display-condensed","Anton","Impact","Arial Narrow",sans-serif;
   --body:"gotham-narrow","Gotham Narrow","Space Grotesk",system-ui,sans-serif;
   --label:"Space Grotesk",system-ui,sans-serif;
   --wrap:1200px; --pad:max(5vw,18px);
@@ -216,6 +216,8 @@ footer nav a:hover{color:var(--red)}
   .tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   .tabbar a[aria-current=page]{color:var(--black)}
 }
+/* Kranto Display Condensed is used at weight 900 (Adobe Fonts). No faux-bold on the fallback. */
+body :is(.h2,.hero h1,.mood .time,.cat h3,.lunch h3,.lunch .price,.quotes q,.reviews .score,.visit .addr,.visit .summer b){font-weight:900;font-synthesis:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none;transform:none}.btn{transition:none}}
 </style>
 </head>
