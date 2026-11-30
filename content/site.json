@@ -28,7 +28,7 @@
       "When Chubby catches Fish, he doesn’t eat him. He takes care of him instead. In return, Fish teaches Chubby how to dance. Together they share food, drinks, music and long nights, and they build a small world that others want to join.",
       "That world is Lebanon’s first design-led handroll bar. Chefs roll each handroll to order at an intimate counter and hand it straight to you the moment it’s ready. Global handroll culture, with the warmth and spontaneous rhythm of a Beirut night."
     ],
-    "illustration": "img/characters/story-table-red.png",
+    "illustration": "img/characters/story-table-black.png",
     "photo": "img/counter.jpg",
     "photo_alt": "The red handroll counter with chefs at work"
   },
@@ -71,7 +71,7 @@
     "summer_label": "Summer season",
     "summer_name": "Faqra Club",
     "summer_text": "Every summer our counter moves up the mountain to Faqra Club, Mount Lebanon.",
-    "illustration": "img/characters/shop-red.png"
+    "illustration": "img/characters/shop-black.png"
   },
   "reviews": {
     "show": true,
