@@ -104,7 +104,7 @@ header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1p
 .mood .time{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.8rem,6.4vw,5rem);line-height:.92}
 .mood p.txt{margin-top:16px;max-width:40ch;font-size:1.05rem}
 .mood.day .label,.mood.day .time{color:var(--orange)}
-.mood.night .label{color:var(--red)}
+.mood.night .label{color:var(--black)}
 
 /* Story */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:start}
@@ -273,8 +273,8 @@ body :is(.h2,.hero h1,.mood .time,.cat h3,.lunch h3,.lunch .price,.quotes q,.rev
       <div class="wrap">
         <div class="head"><p class="label">Hours</p><h2 class="h2" id="hours-title"></h2></div>
         <div class="moods">
-          <div class="mood day"><p class="label">By day</p><p class="time" id="day-time"></p><p class="txt" id="day-text"></p><img class="ch" src="img/characters/dance-black.png" alt="" loading="lazy"></div>
-          <div class="mood night"><p class="label">By night</p><p class="time" id="night-time"></p><p class="txt" id="night-text"></p><img class="ch" src="img/characters/drink-black.png" alt="" loading="lazy"></div>
+          <div class="mood day"><p class="label">By day</p><p class="time" id="day-time"></p><p class="txt" id="day-text"></p></div>
+          <div class="mood night"><p class="label">By night</p><p class="time" id="night-time"></p><p class="txt" id="night-text"></p></div>
         </div>
       </div>
     </section>
@@ -288,7 +288,7 @@ body :is(.h2,.hero h1,.mood .time,.cat h3,.lunch h3,.lunch .price,.quotes q,.rev
 
     <section class="sect reviews" id="reviews">
       <div class="wrap grid">
-        <div><p class="label">What guests say</p><p class="score" id="rv-score"></p><p class="count" id="rv-count"></p><img class="ch" src="img/characters/serving-black.png" alt="" loading="lazy"></div>
+        <div><p class="label">What guests say</p><p class="score" id="rv-score"></p><p class="count" id="rv-count"></p></div>
         <div class="quotes" id="rv-quotes"></div>
       </div>
     </section>
