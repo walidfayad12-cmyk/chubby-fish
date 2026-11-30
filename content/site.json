@@ -6,7 +6,8 @@
   "links": {
     "instagram": "https://www.instagram.com/chubbychubbyfish/",
     "instagram_handle": "@chubbychubbyfish",
-    "maps": "https://share.google/m7Ng0LMx3rlQn4Ew5"
+    "maps": "https://share.google/m7Ng0LMx3rlQn4Ew5",
+    "booking": ""
   },
   "hero": {
     "label": "Handroll bar · Gemmayzeh, Beirut",
@@ -14,7 +15,9 @@
     "headline_accent": "Drinks that linger.",
     "intro": "Fresh temaki hand-rolled at the counter from 1 PM. From 11 PM, a DJ takes over and the counter becomes a bar.",
     "image": "img/terrace.jpg",
-    "image_alt": "The Chubby Fish terrace on Pasteur Street, with yellow umbrellas and plants"
+    "image_alt": "The Chubby Fish terrace on Pasteur Street, with yellow umbrellas and plants",
+    "cta_book": "Book a table",
+    "cta_menu": "See the menu"
   },
   "about": {
     "label": "About us",
@@ -24,15 +27,11 @@
       "When Chubby catches Fish, he doesn’t eat him. He takes care of him instead. In return, Fish teaches Chubby how to dance. Together they share food, drinks, music and long nights, and they build a small world that others want to join.",
       "That world is Lebanon’s first design-led handroll bar. Chefs roll each handroll to order at an intimate counter and hand it straight to you the moment it’s ready. Global handroll culture, with the warmth and spontaneous rhythm of a Beirut night."
     ],
-    "illustration": "img/table.png",
-    "photo": "img/records.jpg",
-    "photo_alt": "Wall of vinyl records behind the bar"
+    "illustration": "img/characters/story-table-red.png",
+    "photo": "img/counter.jpg",
+    "photo_alt": "The red handroll counter with chefs at work"
   },
   "gallery": [
-    {
-      "image": "img/handrolls.jpg",
-      "alt": "Handrolls lined up on a plate"
-    },
     {
       "image": "img/nigiri.jpg",
       "alt": "Salmon nigiri"
@@ -42,12 +41,12 @@
       "alt": "Wagyu burger"
     },
     {
-      "image": "img/cocktail.jpg",
-      "alt": "House cocktail in the sun"
+      "image": "img/cheesecake.jpg",
+      "alt": "Yuzu burnt cheesecake"
     },
     {
-      "image": "img/counter.jpg",
-      "alt": "The red handroll counter with bar stools and chefs at work"
+      "image": "img/cocktail.jpg",
+      "alt": "House cocktail in the sun"
     }
   ],
   "hours": {
@@ -55,7 +54,11 @@
     "day_time": "1 PM — 11 PM",
     "day_text": "Handrolls made in front of you at the counter, at the tables or out on the terrace.",
     "night_time": "From 11 PM",
-    "night_text": "The lights soften, the music comes forward and the DJ takes over. Cocktails, sake and records into the night."
+    "night_text": "The lights soften, the music comes forward and the DJ takes over. Cocktails, sake and records into the night.",
+    "day_image": "img/storefront.jpg",
+    "day_image_alt": "The Chubby Fish storefront on Pasteur Street by day",
+    "night_image": "img/records.jpg",
+    "night_image_alt": "The vinyl wall behind the bar at night"
   },
   "visit": {
     "title": "Pass by for a bite",
@@ -66,7 +69,8 @@
     "show_summer": true,
     "summer_label": "Summer season",
     "summer_name": "Faqra Club",
-    "summer_text": "Every summer our counter moves up the mountain to Faqra Club, Mount Lebanon."
+    "summer_text": "Every summer our counter moves up the mountain to Faqra Club, Mount Lebanon.",
+    "illustration": "img/characters/shop-red.png"
   },
   "reviews": {
     "show": true,
@@ -93,5 +97,19 @@
   },
   "footer": {
     "copyright": "© 2026 Chubby Fish · Pasteur Street, Gemmayzeh, Beirut"
+  },
+  "menu_feature": {
+    "label": "On the menu",
+    "title": "Rolled to order, handed straight to you",
+    "text": "Crisp nori, warm rice and the freshest fish, rolled at the counter the moment you order. Start with a set, then keep going in rounds.",
+    "image": "img/handrolls.jpg",
+    "image_alt": "Handrolls lined up on a plate",
+    "highlights": [
+      "Spicy Salmon",
+      "Surf & Turf",
+      "Wagyu Burger",
+      "Yuzu Burnt Cheesecake"
+    ],
+    "cta": "See the full menu"
   }
 }

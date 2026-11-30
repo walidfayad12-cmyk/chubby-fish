@@ -126,8 +126,24 @@ content:
           - { name: headline, label: Headline (black), type: string }
           - { name: headline_accent, label: Headline second line (red), type: string }
           - { name: intro, label: Intro text, type: text }
-          - { name: image, label: Main photo, type: image }
+          - { name: image, label: Big photo behind the headline, type: image }
           - { name: image_alt, label: Photo description (for accessibility & Google), type: string }
+          - { name: cta_book, label: Booking button text, type: string }
+          - { name: cta_menu, label: Menu button text, type: string }
+      - name: menu_feature
+        label: Menu highlight (home page)
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Big food photo, type: image }
+          - { name: image_alt, label: Photo description, type: string }
+          - name: highlights
+            label: Dishes to highlight (type the exact dish name from the menu)
+            type: string
+            list: true
+          - { name: cta, label: Button text, type: string }
       - name: about
         label: About us
         type: object
@@ -140,7 +156,7 @@ content:
           - { name: photo, label: Photo, type: image }
           - { name: photo_alt, label: Photo description, type: string }
       - name: gallery
-        label: Photo strip (up to 5 shown side by side)
+        label: Photo band (food & drinks, 4 work best)
         type: object
         list:
           collapsible:
@@ -158,6 +174,10 @@ content:
           - { name: day_text, label: Day description, type: text }
           - { name: night_time, label: Night hours (e.g. From 11 PM), type: string }
           - { name: night_text, label: Night description, type: text }
+          - { name: day_image, label: Day photo, type: image }
+          - { name: day_image_alt, label: Day photo description, type: string }
+          - { name: night_image, label: Night photo, type: image }
+          - { name: night_image_alt, label: Night photo description, type: string }
       - name: visit
         label: Locations
         type: object
@@ -166,7 +186,7 @@ content:
           - { name: flagship_label, label: Gemmayzeh — small label, type: string }
           - { name: flagship_name, label: Gemmayzeh — name, type: string }
           - { name: flagship_address, label: Gemmayzeh — address, type: string }
-          - { name: flagship_image, label: Gemmayzeh — photo, type: image }
+          - { name: illustration, label: Illustration next to the address, type: image }
           - { name: show_summer, label: Show the summer location, type: boolean }
           - { name: summer_label, label: Summer — small label, type: string }
           - { name: summer_name, label: Summer — name, type: string }
@@ -189,6 +209,7 @@ content:
         label: Links
         type: object
         fields:
+          - { name: booking, label: Book a table link (reservation page, e.g. ServMe or WhatsApp). Empty = Instagram message, type: string }
           - { name: instagram, label: Instagram URL, type: string }
           - { name: instagram_handle, label: Instagram handle, type: string }
           - { name: maps, label: Google Maps URL, type: string }
