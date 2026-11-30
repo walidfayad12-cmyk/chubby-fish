@@ -410,7 +410,7 @@ function renderSite(s) {
   const v = s.visit || {};
   text('visit-title', v.title);
   text('visit-addr', v.flagship_address);
-  text('visit-sub', [v.flagship_label].filter(Boolean).join(''));
+  text('visit-sub', [v.flagship_label, L.whatsapp_display && `WhatsApp ${L.whatsapp_display}`].filter(Boolean).join(' · '));
   setImg('visit-ill', v.illustration);
   $('summer').innerHTML = v.show_summer === false ? '' : `<p class="label" style="margin:0;color:var(--ink2)">${esc(v.summer_label)}</p><b>${esc(v.summer_name)}</b><p>${esc(v.summer_text)}</p>`;
 

@@ -210,6 +210,7 @@ content:
         type: object
         fields:
           - { name: booking, label: Book a table link (reservation page, e.g. ServMe or WhatsApp). Empty = Instagram message, type: string }
+          - { name: whatsapp_display, label: WhatsApp number shown on the site, type: string }
           - { name: instagram, label: Instagram URL, type: string }
           - { name: instagram_handle, label: Instagram handle, type: string }
           - { name: maps, label: Google Maps URL, type: string }
